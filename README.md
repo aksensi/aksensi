@@ -29,7 +29,3 @@
   <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" alt="tensorflow" width="40" height="40"/></a>
 </p>
 
-# ⭐️GitHub Stats:
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=aksensi&theme=radical&hide_border=false)
-
