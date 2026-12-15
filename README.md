@@ -6,6 +6,7 @@
 - 📖 I'm currently working on Agentic AI and RAG systems at Deutsche Bank.
 
 ## 🤝Socials
+- 🌐 Visit my [website](https://akshayvijaykhanna.dev/)
 - 📧 Reach out to me: akshayvijaykhanna@gmail.com
 - 💼 Connect with me on [LinkedIn](https://www.linkedin.com/in/akshay-vijay-khanna)
 - 🐙 Check out my projects on [GitHub](https://github.com/aksensi)
